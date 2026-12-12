@@ -2,6 +2,10 @@
 
 # Laravel Rust OIDC
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-oidc?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-oidc/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-oidc/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-oidc/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-oidc?style=flat-square)](LICENSE.md)
+
 Sign users in with any OpenID Connect provider (Keycloak, Okta, Auth0, Entra, Authentik...) in a [Laravel for Rust](https://laravel.com/rust/docs) app: it reads the provider's discovery document, registers it as the `oidc` social login provider, links each identity (issuer + subject) to a user in an `oidc_identities` table, and ships redirect, callback and logout handlers.
 
 A Rust take on [jeffersongoncalves/laravel-oidc](https://github.com/jeffersongoncalves/laravel-oidc) and the flow of [filament-oidc](https://github.com/jeffersongoncalves/filament-oidc). The framework's social login runs the OAuth part (state, PKCE, code exchange); the profile comes from the provider's userinfo endpoint. Same design as [laravel-go-oidc](https://github.com/jeffersongoncalves/laravel-go-oidc).
